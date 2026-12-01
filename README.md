@@ -131,6 +131,7 @@ Explorando agora: n8n e novas formas de orquestrar times de agentes de IA.
 
 - Tecnólogo em Ciência de Dados, Anhanguera Educação (2025 a 2027, em andamento)
 - Tecnólogo em Análise e Desenvolvimento de Sistemas, Faculdade Impacta (2023 a 2026, em andamento)
+- Cursos em IA: Claude Code 101 e AI Fluency: Framework & Foundations (Anthropic, 2026)
 
 ## O que escrevo
 
